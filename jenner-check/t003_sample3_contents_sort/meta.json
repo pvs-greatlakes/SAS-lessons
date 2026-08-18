@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_sample3_contents_sort",
+  "source_file": "sample3.sas",
+  "source_blob_sha": "c3ded4a3cd0a2a58e1ff55856b05faf18fd318ca",
+  "source_commit": "d563e1e0aeef2c9754235552ced996bcb6b169fc",
+  "notes": "Inline DATALINES script: PROC CONTENTS, PROC SORT by gender, PROC PRINT, PROC MEANS grouped by CLASS gender, on blood sugar data. Only edit: dropped the hardcoded path= option on ODS RTF FILE (was /home/u58742920/output)."
+}

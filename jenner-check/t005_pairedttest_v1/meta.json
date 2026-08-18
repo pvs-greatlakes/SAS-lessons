@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_pairedttest_v1",
+  "source_file": "pairedttest-V1.sas",
+  "source_blob_sha": "410b483f06ba8bbb94fe65ad23447b4443a384ee",
+  "source_commit": "d563e1e0aeef2c9754235552ced996bcb6b169fc",
+  "notes": "Paired t-test on before/after scores: PROC MEANS (twice), a DATA step formatting mean+/-sd as text, two PROC PRINTs, PROC TTEST PAIRED, all under ODS RTF. Edits: hardcoded infile path (/home/u58742920/data/scores.csv) replaced with equivalent inline DATALINES (synthetic paired scores, same 3-column shape); hardcoded ODS RTF path= dropped; added an explicit RUN; after the DATA SCORES3 step -- its absence let the following ods rtf file= statement get silently discarded by a Jenner parser bug (regression test filed for that construct)."
+}

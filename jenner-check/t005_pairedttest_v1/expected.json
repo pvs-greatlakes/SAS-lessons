@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T01:40:00Z",
+  "_captured_run_id": "r_c3168a6a3872497aa69ef59fa2b09280",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote scores (10 rows, 3 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 3 variables",
+    "NOTE: PROC TTEST statement used.",
+    "NOTE: ODS RTF: wrote report to"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

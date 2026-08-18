@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_sample4_hdl_means",
+  "source_file": "sample4.sas",
+  "source_blob_sha": "69cdf9ff9d6fd2b7f2970b541ce02db3fbe1ecd2",
+  "source_commit": "d563e1e0aeef2c9754235552ced996bcb6b169fc",
+  "notes": "PROC MEANS (NONOBS, maxdec=2) on before/after HDL cholesterol readings with a computed diff column. Original read a hardcoded CSV path (/home/u58742920/data/CONTROL_GROUP_HDL_mg_dl...csv, firstobs=2); swapped for equivalent inline DATALINES with fabricated volunteer IDs and synthetic HDL values matching the same column shape (Volunteer_id $, B_HDL, E_HDL) -- no real health data used or needed."
+}

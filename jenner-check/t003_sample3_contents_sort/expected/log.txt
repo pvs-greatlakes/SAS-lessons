@@ -1,0 +1,24 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA TEMP
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote TEMP (10 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=TEMP
+
+NOTE: PROC CONTENTS completed: 10 observations, 5 variables
+NOTE: PROC SORT data=temp
+
+NOTE: Read 10 rows from temp.
+NOTE: Wrote temp (10 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=temp
+
+NOTE: PROC PRINT completed: 10 observations printed, 5 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: ODS RTF: wrote report to /tmp/work/r_a0c9cb86ec474ea383a0918257e01291/sample3.rtf.
