@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sample2_means_freq",
+  "source_file": "sample2.sas",
+  "source_blob_sha": "3b8dbc7d1d600829ec6bdbbdaaa584e9b7811dd4",
+  "source_commit": "d563e1e0aeef2c9754235552ced996bcb6b169fc",
+  "notes": "Inline DATALINES script computing PROC MEANS and filtered PROC PRINT on fasting/post-prandial blood sugar readings. Only edit: dropped the hardcoded path= option on ODS RTF FILE (was /home/u58742920/output) so the report writes relative to the run's work dir."
+}

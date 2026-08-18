@@ -1,0 +1,65 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: TEMP
+Observations:  10
+Variables:     5
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  ------------
+  1  FBS        Num      8          
+  2  GENDER    Char      8          
+  3  ID         Num      8          Volunteer ID
+  4  Name      Char     30          
+  5  PPBS       Num      8          
+
+-------------------------------------------------------------------------------
+
+                                                   Blood Sugar Levels
+
+  Obs       Name  ID  GENDER  FBS  PPBS
+    1  Daisy       5  Female   90   140
+    2  Elizabeth   7  Female   89   150
+    3  Fawlin      8  Female   93   145
+    4  Gabby       9  Female   70   120
+    5  Antony      1  Male     80   130
+    6  Benny       2  Male     90   140
+    7  Cyril       3  Male    103   153
+    8  David       4  Male    112   180
+    9  Edward      6  Male    102   160
+   10  Henry      10  Male     85   140
+
+                                Blood Sugar Levels summary statistics grouped by gender
+
+                                                  The MEANS Procedure
+
+                                          Analysis Variable : ID Volunteer ID
+
+                              N
+        GENDER              Obs              N           Mean        Std Dev        Minimum        Maximum
+        --------------------------------------------------------------------------------------------------
+        Female                4              4      7.2500000      1.7078251      5.0000000      9.0000000
+        Male                  6              6      4.3333333      3.2659863      1.0000000     10.0000000
+        --------------------------------------------------------------------------------------------------
+
+                                                Analysis Variable : FBS
+
+                              N
+        GENDER              Obs              N           Mean        Std Dev        Minimum        Maximum
+        --------------------------------------------------------------------------------------------------
+        Female                4              4     85.5000000     10.4721854     70.0000000     93.0000000
+        Male                  6              6     95.3333333     12.2583305     80.0000000    112.0000000
+        --------------------------------------------------------------------------------------------------
+
+                                                Analysis Variable : PPBS
+
+                              N
+        GENDER              Obs              N           Mean        Std Dev        Minimum        Maximum
+        --------------------------------------------------------------------------------------------------
+        Female                4              4    138.7500000     13.1497782    120.0000000    150.0000000
+        Male                  6              6    150.5000000     17.9304211    130.0000000    180.0000000
+        --------------------------------------------------------------------------------------------------
+

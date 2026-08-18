@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_sample1_air",
+  "source_file": "sample1.sas",
+  "source_blob_sha": "bf2bcc87f11b9710f46fffed296ae36eba732968",
+  "source_commit": "d563e1e0aeef2c9754235552ced996bcb6b169fc",
+  "notes": "Trivial PROC PRINT of sashelp.air, unmodified from source; runs as-is with no substitution needed."
+}

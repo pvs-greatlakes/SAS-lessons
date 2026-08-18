@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_sample5_dept_means",
+  "source_file": "sample5 .sas",
+  "source_blob_sha": "55128d157554a74c9bf253ac9576ff58c5fb3ca2",
+  "source_commit": "d563e1e0aeef2c9754235552ced996bcb6b169fc",
+  "notes": "Verbatim copy, no edits: inline DATALINES employee roster, PROC SORT by DEPT, PROC MEANS of SALARY grouped by CLASS DEPT (dropping EMPNO/DOJ). List-input on 'SALES & MARKETING' truncates DEPT at the first whitespace token ('SALES') exactly as real SAS list input would; the run still completes with sane grouped means."
+}

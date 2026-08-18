@@ -1,0 +1,35 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA scores
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote scores (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset SCORES2 has 1 observations and 6 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA SCORES3
+
+
+NOTE: Read 1 rows from SCORES2.
+NOTE: Wrote SCORES3 (1 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=SCORES
+
+NOTE: PROC PRINT completed: 10 observations printed, 3 variables
+NOTE: PROC PRINT data=SCORES3
+
+NOTE: PROC PRINT completed: 1 observations printed, 8 variables
+NOTE: PROC TTEST data=scores
+
+NOTE: ODS plot written: ttest_summary.spec.json
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+NOTE: ODS RTF: wrote report to /tmp/work/r_c3168a6a3872497aa69ef59fa2b09280/PAIRED-T-TEST.rtf.
